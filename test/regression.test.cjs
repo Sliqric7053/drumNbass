@@ -28,7 +28,8 @@ test('keyboard and pad taps each replay once and clear the flash', () => {
   padHandlers.click();
   handlers.keydown({ key: 'A' });
   handlers.keydown({ key: 'a', repeat: true });
-  assert.equal(hits, 2);
+  handlers.keydown({ key: 'ф', code: 'KeyA' });
+  assert.equal(hits, 3);
   assert.equal(active, true);
   reset();
   assert.equal(active, false);
