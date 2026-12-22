@@ -1,2 +1,9 @@
 # drumNbass
 Vanilla JS drumkit with CSS only
+
+
+## Sound Studio
+
+Serve locally with `python3 -m http.server 8000 --bind 127.0.0.1`, then open http://127.0.0.1:8000. Play by key or button, capture up to 16 steps, adjust tempo, and play or stop. Existing samples ship locally. The optional Prompt API is device-dependent; generate deliberately and play only when ready. Model output must be a short list of valid pad letters. No external inference, telemetry, account or substitute model.
+
+This branch targets the existing GitHub Pages branch; it does not change master.
