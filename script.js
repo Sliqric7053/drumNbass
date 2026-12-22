@@ -19,6 +19,7 @@ pads.forEach(pad => {
 });
 window.addEventListener('keydown', event => {
     if (event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
-    const code = keyCodes[event.key.toLowerCase()];
+    const physicalKey = /^Key[A-Z]$/.test(event.code) ? event.code.slice(3).toLowerCase() : null;
+    const code = keyCodes[physicalKey || event.key.toLowerCase()];
     if (code) playSound(code);
 });
