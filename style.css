@@ -49,3 +49,9 @@ kbd {
   letter-spacing: .1rem;
   color: #ffc600;
 }
+
+.key:focus-visible { outline: 3px solid #ffc600; outline-offset: 3px; }
+@media (max-width: 720px) {
+  .keys { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; align-content: center; padding: 1rem; box-sizing: border-box; }
+  .key { margin: 0; width: 100%; }
+}
